@@ -1,0 +1,14 @@
+{
+  "name": "agente-gobeaute",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Servidor MCP de agentic commerce (Gobeaute/Apice) para o GoDeploy",
+  "main": "src/index.ts",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "5.6.3"
+  }
+}
